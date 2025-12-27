@@ -1,0 +1,187 @@
+
+export const translations = {
+  en: {
+    // Navigation
+    nav_login: "Login",
+    nav_favorites: "Favorites",
+    nav_cart: "Bag",
+
+    // Hero
+    hero_title: "Artistry in Every Breath",
+    hero_subtitle: "Handcrafted glassware for the modern connoisseur.",
+
+    // Product
+    the_craft: "The Craft",
+    specifications: "Specifications",
+    maintenance_guide: "Maintenance Guide",
+    add_to_collection: "Add to Collection",
+    add_to_bag: "Add to Bag",
+    height: "Height",
+    material: "Material",
+    weight: "Weight",
+    size: "Size",
+    joint: "Joint Size",
+    style: "Style",
+    type: "Type",
+    category: "Category",
+    theme: "Theme",
+    view_3d: "3D View",
+    view_image: "Still Image",
+    explore: "Explore",
+    remove: "Remove",
+
+    // Cart
+    cart_empty: "Your bag is empty",
+    total: "Total",
+    checkout: "Checkout",
+    close: "Close",
+    subtotal: "Subtotal",
+    shipping: "Shipping",
+    tax: "Tax",
+    free_shipping: "Free",
+
+    // Checkout
+    checkout_title: "Checkout",
+    shipping_info: "Shipping Information",
+    payment_info: "Payment Information",
+    order_summary: "Order Summary",
+    first_name: "First Name",
+    last_name: "Last Name",
+    email: "Email",
+    phone: "Phone",
+    address: "Address",
+    city: "City",
+    state: "State/Province",
+    zip_code: "ZIP Code",
+    country: "Country",
+    card_number: "Card Number",
+    card_holder: "Cardholder Name",
+    expiry_date: "MM/YY",
+    cvv: "CVV",
+    place_order: "Place Order",
+    back_to_cart: "Back to Cart",
+    continue_to_payment: "Continue to Payment",
+    back_to_shipping: "Back to Shipping",
+
+    // Order Success
+    order_success: "Order Confirmed!",
+    order_success_subtitle: "Thank you for your purchase",
+    order_number: "Order Number",
+    estimated_delivery: "Estimated Delivery",
+    continue_shopping: "Continue Shopping",
+    track_order: "Track Order",
+
+    // Order Tracking
+    order_tracking: "Order Tracking",
+    tracking_number: "Tracking Number",
+    order_status: "Order Status",
+    status_processing: "Processing",
+    status_shipped: "Shipped",
+    status_in_transit: "In Transit",
+    status_out_for_delivery: "Out for Delivery",
+    status_delivered: "Delivered",
+    generate_mock_orders: "Generate Mock Orders",
+    no_orders: "No orders yet",
+    view_all_orders: "View All Orders",
+    order_details: "Order Details",
+    items_in_order: "Items",
+    shipping_address: "Shipping Address",
+
+    // General
+    back: "Back",
+    next: "Next",
+    loading: "Loading...",
+  },
+  zh: {
+    // Navigation
+    nav_login: "登录",
+    nav_favorites: "收藏夹",
+    nav_cart: "购物袋",
+
+    // Hero
+    hero_title: "每一口皆是艺术",
+    hero_subtitle: "专为现代鉴赏家打造的手工玻璃制品。",
+
+    // Product
+    the_craft: "匠心工艺",
+    specifications: "规格参数",
+    maintenance_guide: "保养指南",
+    add_to_collection: "加入收藏",
+    add_to_bag: "加入购物袋",
+    height: "高度",
+    material: "材质",
+    weight: "重量",
+    size: "尺寸",
+    joint: "接口规格",
+    style: "风格",
+    type: "类型",
+    category: "类别",
+    theme: "主题",
+    view_3d: "3D 预览",
+    view_image: "平面图",
+    explore: "探索",
+    remove: "移除",
+
+    // Cart
+    cart_empty: "购物袋空空如也",
+    total: "总计",
+    checkout: "结账",
+    close: "关闭",
+    subtotal: "小计",
+    shipping: "运费",
+    tax: "税费",
+    free_shipping: "免费",
+
+    // Checkout
+    checkout_title: "结账",
+    shipping_info: "配送信息",
+    payment_info: "支付信息",
+    order_summary: "订单摘要",
+    first_name: "名",
+    last_name: "姓",
+    email: "邮箱",
+    phone: "电话",
+    address: "详细地址",
+    city: "城市",
+    state: "省份",
+    zip_code: "邮编",
+    country: "国家",
+    card_number: "卡号",
+    card_holder: "持卡人姓名",
+    expiry_date: "月/年",
+    cvv: "安全码",
+    place_order: "提交订单",
+    back_to_cart: "返回购物车",
+    continue_to_payment: "继续填写支付信息",
+    back_to_shipping: "返回配送信息",
+
+    // Order Success
+    order_success: "订单确认成功！",
+    order_success_subtitle: "感谢您的购买",
+    order_number: "订单号",
+    estimated_delivery: "预计送达",
+    continue_shopping: "继续购物",
+    track_order: "追踪订单",
+
+    // Order Tracking
+    order_tracking: "订单追踪",
+    tracking_number: "物流单号",
+    order_status: "订单状态",
+    status_processing: "处理中",
+    status_shipped: "已发货",
+    status_in_transit: "运输中",
+    status_out_for_delivery: "派送中",
+    status_delivered: "已签收",
+    generate_mock_orders: "生成模拟订单",
+    no_orders: "暂无订单",
+    view_all_orders: "查看全部订单",
+    order_details: "订单详情",
+    items_in_order: "商品",
+    shipping_address: "配送地址",
+
+    // General
+    back: "返回",
+    next: "下一步",
+    loading: "加载中...",
+  }
+};

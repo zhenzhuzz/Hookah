@@ -1,0 +1,352 @@
+[
+  {
+    "id": "ZF112-FB",
+    "numericId": 1,
+    "name": {
+      "en": "Sunflower Bees",
+      "zh": "向日葵蜜蜂"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Sunflower Bees",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 向日葵蜜蜂"
+    },
+    "price": 195,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "nature",
+    "image": "/images/Snipaste_2025-12-27_16-21-29.png",
+    "story": {
+      "en": "A vibrant celebration of summer gardens, featuring hand-painted sunflowers dancing with golden bees. Each piece captures the warmth of sunny days and the gentle hum of nature's pollinators.",
+      "zh": "这是对夏日花园的热情礼赞，手绘的向日葵与金色蜜蜂翩翩起舞。每一件作品都捕捉了阳光明媚的温暖和大自然授粉者的轻柔嗡鸣。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-FS",
+    "numericId": 2,
+    "name": {
+      "en": "Sea Fish",
+      "zh": "海洋鱼群"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Sea Fish",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 海洋鱼群"
+    },
+    "price": 195,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "ocean",
+    "image": "/images/Snipaste_2025-12-27_16-21-51.png",
+    "story": {
+      "en": "Dive into the depths with this oceanic masterpiece. Colorful tropical fish swim through crystalline waters, bringing the tranquil beauty of coral reefs to your collection.",
+      "zh": "沉浸于这件海洋杰作的深处。色彩斑斓的热带鱼在清澈的水中畅游，将珊瑚礁的宁静之美带入您的收藏。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-HB",
+    "numericId": 3,
+    "name": {
+      "en": "Honey Bees",
+      "zh": "蜜蜂采蜜"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Honey Bees",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 蜜蜂采蜜"
+    },
+    "price": 195,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "nature",
+    "image": "/images/Snipaste_2025-12-27_16-22-05.png",
+    "story": {
+      "en": "Witness the ancient dance of honeybees at work. Intricate hexagonal patterns meet graceful bee illustrations, honoring the vital role these creatures play in our ecosystem.",
+      "zh": "见证蜜蜂辛勤工作的古老舞蹈。精致的六边形图案与优雅的蜜蜂插画相遇，致敬这些生灵在生态系统中的重要角色。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-MU",
+    "numericId": 4,
+    "name": {
+      "en": "Mushrooms",
+      "zh": "蘑菇森林"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Mushrooms",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 蘑菇森林"
+    },
+    "price": 195,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "nature",
+    "image": "/images/Snipaste_2025-12-27_16-22-36.png",
+    "story": {
+      "en": "Step into an enchanted forest where whimsical mushrooms dot the landscape. This piece evokes the magic of woodland mysteries and the quiet wonder of nature's hidden corners.",
+      "zh": "步入一片魔法森林，奇幻的蘑菇点缀其间。这件作品唤起了林间秘境的魔力和大自然隐秘角落的静谧奇观。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-MB",
+    "numericId": 5,
+    "name": {
+      "en": "Mushroom Bros",
+      "zh": "蘑菇兄弟"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Mushroom Bros",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 蘑菇兄弟"
+    },
+    "price": 220,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "character",
+    "image": "/images/Snipaste_2025-12-27_16-22-46.png",
+    "story": {
+      "en": "A playful tribute to gaming nostalgia. These iconic mushroom characters bring joy and a touch of retro fun to this premium collector's piece.",
+      "zh": "对游戏怀旧情怀的趣味致敬。这些标志性的蘑菇角色为这件高端收藏品带来欢乐和复古趣味。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-RM",
+    "numericId": 6,
+    "name": {
+      "en": "Mick & Rorty",
+      "zh": "米克与罗蒂"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Mick & Rorty",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 米克与罗蒂"
+    },
+    "price": 220,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "character",
+    "image": "/images/Snipaste_2025-12-27_16-23-07.png",
+    "story": {
+      "en": "Interdimensional adventures await! This piece features beloved animated characters in a cosmic setting, perfect for fans who appreciate bold creativity and humor.",
+      "zh": "跨维度冒险等待着您！这件作品在宇宙背景下展现深受喜爱的动画角色，非常适合欣赏大胆创意与幽默的粉丝。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-PM",
+    "numericId": 7,
+    "name": {
+      "en": "Battle Monsters",
+      "zh": "怪兽大战"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Battle Monsters",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 怪兽大战"
+    },
+    "price": 220,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "character",
+    "image": "/images/Snipaste_2025-12-27_16-23-16.png",
+    "story": {
+      "en": "Gotta catch the craftsmanship! This collector's piece showcases beloved pocket monsters in stunning detail, a must-have for trainers and glass enthusiasts alike.",
+      "zh": "必须收集这份匠心！这件收藏品以惊人的细节展示了深受喜爱的口袋怪兽，是训练师和玻璃爱好者的必备之选。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-DB",
+    "numericId": 8,
+    "name": {
+      "en": "Dancing Bear",
+      "zh": "舞动熊熊"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Dancing Bear",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 舞动熊熊"
+    },
+    "price": 220,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "character",
+    "image": "/images/Snipaste_2025-12-27_16-23-27.png",
+    "story": {
+      "en": "Iconic dancing bears celebrate the spirit of joy and freedom. This piece pays homage to counterculture artistry with vibrant colors and playful movement.",
+      "zh": "标志性的舞动熊熊庆祝欢乐与自由的精神。这件作品以鲜艳的色彩和俏皮的动感向反主流文化艺术致敬。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-CC",
+    "numericId": 9,
+    "name": {
+      "en": "Cupcakes",
+      "zh": "纸杯蛋糕"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Cupcakes",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 纸杯蛋糕"
+    },
+    "price": 195,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "food",
+    "image": "/images/Snipaste_2025-12-27_16-23-36.png",
+    "story": {
+      "en": "Sweet indulgence meets artistic expression. Adorable cupcakes with pastel frosting and sprinkles bring a delicious touch of whimsy to this charming piece.",
+      "zh": "甜蜜的放纵与艺术表达相遇。可爱的纸杯蛋糕配上柔和色调的糖霜和糖珠，为这件迷人的作品增添了一抹甜美的奇思妙想。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  },
+  {
+    "id": "ZF112-CC2",
+    "numericId": 10,
+    "name": {
+      "en": "Cupcakes II",
+      "zh": "纸杯蛋糕 II"
+    },
+    "fullName": {
+      "en": "12\" 14mm Sprinkler Over Gridline Bubbler - Cupcakes II",
+      "zh": "12英寸 14mm 喷淋网格起泡器 - 纸杯蛋糕 II"
+    },
+    "price": 195,
+    "category": "Sprinkler Bubbler",
+    "specs": {
+      "size": "12\"",
+      "joint": "14mm",
+      "style": "Gridline",
+      "type": "Bubbler",
+      "material": {
+        "en": "Borosilicate Glass",
+        "zh": "高硼硅玻璃"
+      },
+      "weight": "1.2kg"
+    },
+    "theme": "food",
+    "image": "/images/Snipaste_2025-12-27_16-23-50.png",
+    "story": {
+      "en": "The sequel to our beloved cupcake design! Featuring a new arrangement of sugary delights, this piece continues the celebration of life's sweetest moments.",
+      "zh": "我们深受喜爱的纸杯蛋糕设计续作！以全新排列的甜蜜美味为特色，这件作品延续了对生活最甜蜜时刻的庆祝。"
+    },
+    "maintenance": {
+      "en": "Rinse with lukewarm distilled water after each use. Avoid abrasive materials. Store upright in a cool, dry place.",
+      "zh": "每次使用后用温蒸馏水冲洗。避免使用研磨材料。直立存放于阴凉干燥处。"
+    }
+  }
+]
